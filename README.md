@@ -1,1 +1,1 @@
-# my-first-repo
+I'm a Power Platform developer learning GitHub.
